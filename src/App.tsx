@@ -38,7 +38,7 @@ const copy = {
       ],
       [
         "Gestiones administrativas",
-        "Solicitudes, consultas y actuaciones ante instituciones del Estado.",
+        "Solicitudes, consultas and actuaciones ante instituciones del Estado.",
       ],
       [
         "Representación legal",
@@ -115,7 +115,7 @@ const copy = {
     disclaimer:
       "Contenido informativo. No constituye asesoría legal ni garantiza resultados.",
     waGreeting:
-      "Hola, Mgtr. Rogelio Ávila. Deseo solicitar una consulta legal.",
+      "Hola, Mgtr. Rogelino Avilés. Deseo solicitar una consulta legal.",
   },
   en: {
     nav: ["Services", "How it works", "Questions"],
@@ -231,7 +231,7 @@ const copy = {
     disclaimer:
       "Informational content only. It is not legal advice and does not guarantee results.",
     waGreeting:
-      "Hello, Mr. Rogelio Ávila. I would like to request a legal consultation.",
+      "Hello, Mr. Rogelino Avilés. I would like to request a legal consultation.",
   },
 };
 
@@ -290,7 +290,7 @@ export default function App() {
     const d = new FormData(e.currentTarget);
     const message = `${t.waGreeting}\n\n*DATOS DE CONTACTO*\n${t.labels[0]}: ${d.get("name")}\n${t.labels[1]}: ${d.get("contact")}\n${lang === "es" ? "Ubicación" : "Location"}: ${d.get("location")}\n${t.labels[5]}: ${d.get("preference")}\n\n*INFORMACIÓN DEL ASUNTO*\n${t.labels[2]}: ${d.get("area")}\n${t.labels[3]}: ${d.get("stage")}\n${lang === "es" ? "Urgencia o fecha límite" : "Urgency or deadline"}: ${d.get("deadline") || "No indicada"}\n${lang === "es" ? "Otra parte involucrada" : "Other party involved"}: ${d.get("counterparty") || "No indicada"}\n${lang === "es" ? "Documentos disponibles" : "Documents available"}: ${d.get("documents")}\n\n*RESUMEN*\n${d.get("details")}\n\n*RESULTADO QUE BUSCA*\n${d.get("outcome")}`;
     window.open(
-      `https://wa.me/50769803904?text=${encodeURIComponent(message)}`,
+      `https://wa.me/50765164741?text=${encodeURIComponent(message)}`,
       "_blank",
       "noopener,noreferrer",
     );
@@ -298,10 +298,10 @@ export default function App() {
   return (
     <main>
       <header id="header">
-        <a className="brand" href="#top" aria-label="Rogelio Ávila inicio">
+        <a className="brand" href="#top" aria-label="Rogelino Avilés inicio">
           <span className="monogram">RA</span>
           <span>
-            Rogelio Ávila<small>{t.footer}</small>
+            Rogelino Avilés<small>{t.footer}</small>
           </span>
         </a>
         <nav>
@@ -366,7 +366,7 @@ export default function App() {
             ”
           </blockquote>
           <div className="card-name">
-            Mgtr. Rogelio Ávila
+            Mgtr. Rogelino Avilés
             <small>
               {lang === "es"
                 ? "Abogado · Asesor legal"
@@ -514,7 +514,7 @@ export default function App() {
             <span>WA</span>
             <div>
               <small>WhatsApp</small>
-              <strong>+507 6980-3904</strong>
+              <strong>+507 6516-4741</strong>
             </div>
           </div>
           <div className="safe-note">
@@ -756,20 +756,20 @@ export default function App() {
         <a className="brand" href="#top">
           <span className="monogram">RA</span>
           <span>
-            Rogelio Ávila<small>{t.footer}</small>
+            Rogelino Avilés<small>{t.footer}</small>
           </span>
         </a>
         <p>
           {t.disclaimer}
-          <br />© 2026 Rogelio Ávila.
+          <br />© 2026 Rogelino Avilés.
         </p>
-        <a href="https://wa.me/50769803904" target="_blank" rel="noreferrer">
+        <a href="https://wa.me/50765164741" target="_blank" rel="noreferrer">
           WhatsApp ↗
         </a>
       </footer>
       <a
         className="floating-wa"
-        href="https://wa.me/50769803904"
+        href="https://wa.me/50765164741"
         target="_blank"
         rel="noreferrer"
         aria-label="WhatsApp"
