@@ -40,3 +40,7 @@ next-env.d.ts
 /.sites-runtime/
 /outputs/
 /work/
+
+.dev.vars*
+!.dev.vars.example
+!.env.example
