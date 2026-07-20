@@ -1,5 +1,3 @@
-"use client";
-
 import { FormEvent, useEffect, useState } from "react";
 
 const copy = {
@@ -237,7 +235,7 @@ const copy = {
   },
 };
 
-export default function Home() {
+export default function App() {
   const [lang, setLang] = useState<"es" | "en">("es");
   const [theme, setTheme] = useState<"light" | "dark">("light");
   const [formStep, setFormStep] = useState(1);
@@ -299,7 +297,7 @@ export default function Home() {
   }
   return (
     <main>
-      <header>
+      <header id="header">
         <a className="brand" href="#top" aria-label="Rogelio Ávila inicio">
           <span className="monogram">RA</span>
           <span>
